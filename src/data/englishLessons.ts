@@ -1,0 +1,691 @@
+import { Lesson } from '../types';
+
+export const ENGLISH_LEVELS = ['A0', 'A1', 'A2', 'TOEIC Foundation', 'TOEIC Practice'] as const;
+
+export const ENGLISH_LESSONS: Lesson[] = [
+  // === A0: ABSOLUTE BEGINNER (12 topics) ===
+  {
+    id: 'en-a0-01',
+    language: 'english',
+    level: 'A0',
+    topic: 'English Alphabet',
+    title: 'The English Alphabet (26 Letters)',
+    titleVi: 'Bảng chữ cái tiếng Anh (26 chữ cái)',
+    durationMinutes: 10,
+    objectives: [
+      'Nhận diện và đọc đúng tên 26 chữ cái tiếng Anh.',
+      'Phân biệt 5 nguyên âm (A, E, I, O, U) và 21 phụ âm.',
+      'Biết cách đánh vần tên riêng cơ bản.',
+    ],
+    explanationVi:
+      'Bảng chữ cái tiếng Anh gồm 26 chữ cái: 5 nguyên âm chính (A, E, I, O, U) và 21 phụ âm. Học chắc tên chữ cái giúp bạn dễ dàng đánh vần tên mình, email, số mã hoặc địa chỉ khi giao tiếp.',
+    keyPoints: [
+      '5 nguyên âm: A /eɪ/, E /iː/, I /aɪ/, O /oʊ/, U /juː/.',
+      'Cẩn thận dễ nhầm: G /dʒiː/ vs J /dʒeɪ/; E /iː/ vs I /aɪ/; A /eɪ/ vs R /ɑːr/.',
+      'Khi hỏi đánh vần: "How do you spell your name?"',
+    ],
+    vocabulary: [
+      { word: 'alphabet', pronunciation: '/ˈælfəbet/', meaningVi: 'bảng chữ cái' },
+      { word: 'vowel', pronunciation: '/ˈvaʊəl/', meaningVi: 'nguyên âm' },
+      { word: 'consonant', pronunciation: '/ˈkɒnsənənt/', meaningVi: 'phụ âm' },
+      { word: 'spell', pronunciation: '/spel/', meaningVi: 'đánh vần' },
+    ],
+    examples: [
+      { sentence: 'A, B, C, D, E, F, G.', pronunciation: '/eɪ biː siː diː iː ef dʒiː/', translationVi: '7 chữ cái đầu tiên.' },
+      { sentence: 'How do you spell your name?', pronunciation: '/haʊ duː juː spel jɔːr neɪm/', translationVi: 'Bạn đánh vần tên mình như thế nào?' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-01-q1',
+        type: 'multiple_choice',
+        question: 'Nhóm nào sau đây CHỈ gồm các nguyên âm tiếng Anh?',
+        options: ['A, E, I, O, U', 'A, B, C, D, E', 'E, I, O, U, Y', 'A, E, O, R, S'],
+        correctAnswer: 'A, E, I, O, U',
+        explanationVi: '5 nguyên âm chuẩn trong bảng chữ cái tiếng Anh là A, E, I, O, U.',
+      },
+      {
+        id: 'en-a0-01-q2',
+        type: 'multiple_choice',
+        question: 'Chữ cái "J" được phát âm là gì?',
+        options: ['/dʒiː/', '/dʒeɪ/', '/aɪ/', '/iː/'],
+        correctAnswer: '/dʒeɪ/',
+        explanationVi: 'G đọc là /dʒiː/, còn J đọc là /dʒeɪ/. Đây là cặp người Việt rất dễ nhầm.',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-02',
+    language: 'english',
+    level: 'A0',
+    topic: 'Pronunciation Basics',
+    title: 'Pronunciation Basics & Final Sounds',
+    titleVi: 'Phát âm cơ bản và âm cuối (Ending Sounds)',
+    durationMinutes: 12,
+    objectives: [
+      'Hiểu tầm quan trọng của âm cuối trong tiếng Anh.',
+      'Nhận biết trọng âm từ (word stress) đơn giản.',
+    ],
+    explanationVi:
+      'Khác với tiếng Việt, tiếng Anh dựa nhiều vào âm cuối (ending sounds) như /s/, /t/, /d/, /k/, /m/ để phân biệt nghĩa của từ (ví dụ: nine /naɪn/ vs nice /naɪs/ vs night /naɪt/). Ngoài ra, mỗi từ nhiều âm tiết luôn có một âm tiết nhấn mạnh hơn gọi là trọng âm.',
+    keyPoints: [
+      'Luôn bật nhẹ âm cuối: book /bʊk/, rice /raɪs/, time /taɪm/.',
+      'Trọng âm (dấu ˈ trong IPA) đọc cao, dài và rõ hơn các âm khác: ˈteacher, hoˈtel.',
+    ],
+    vocabulary: [
+      { word: 'sound', pronunciation: '/saʊnd/', meaningVi: 'âm thanh' },
+      { word: 'stress', pronunciation: '/stres/', meaningVi: 'trọng âm' },
+      { word: 'repeat', pronunciation: '/rɪˈpiːt/', meaningVi: 'lặp lại' },
+    ],
+    examples: [
+      { sentence: 'Please repeat after me.', pronunciation: '/pliːz rɪˈpiːt ˈæftər miː/', translationVi: 'Vui lòng lặp lại theo tôi.' },
+      { sentence: 'rice / nice / nine', pronunciation: '/raɪs/ · /naɪs/ · /naɪn/', translationVi: 'Chỉ khác âm cuối nhưng nghĩa hoàn toàn khác nhau.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-02-q1',
+        type: 'multiple_choice',
+        question: 'Trong phiên âm /ˈtiːtʃər/, dấu ˈ đứng trước âm tiết nào?',
+        options: ['Âm tiết thứ nhất (tiː)', 'Âm tiết thứ hai (tʃər)', 'Không có trọng âm', 'Nhấn cả hai bằng nhau'],
+        correctAnswer: 'Âm tiết thứ nhất (tiː)',
+        explanationVi: 'Dấu trọng âm chính ˈ luôn đặt ngay trước âm tiết được nhấn mạnh.',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-03',
+    language: 'english',
+    level: 'A0',
+    topic: 'Phonetic Symbols (IPA)',
+    title: 'Introduction to IPA Symbols',
+    titleVi: 'Làm quen bảng phiên âm quốc tế (IPA)',
+    durationMinutes: 15,
+    objectives: [
+      'Phân biệt nguyên âm ngắn và nguyên âm dài.',
+      'Nhận diện cặp âm khó với người Việt: /θ/ - /ð/, /ʃ/ - /s/.',
+    ],
+    explanationVi:
+      'Bảng IPA (International Phonetic Alphabet) có 44 âm giúp bạn đọc đúng MỌI từ mới khi tra từ điển mà không phải đoán mặt chữ. Dấu hai chấm (ː) báo hiệu nguyên âm dài.',
+    keyPoints: [
+      'Nguyên âm ngắn vs dài: /ɪ/ (ship - tàu) vs /iː/ (sheep - cừu).',
+      'Âm /θ/ (think, thank) và /ð/ (this, that): đặt đầu lưỡi nhẹ giữa hai răng.',
+      'Âm /ʃ/ (she, shop): chu môi nhẹ như ra hiệu im lặng.',
+    ],
+    vocabulary: [
+      { word: 'sheep', pronunciation: '/ʃiːp/', meaningVi: 'con cừu' },
+      { word: 'ship', pronunciation: '/ʃɪp/', meaningVi: 'con tàu' },
+      { word: 'think', pronunciation: '/θɪŋk/', meaningVi: 'suy nghĩ' },
+      { word: 'this', pronunciation: '/ðɪs/', meaningVi: 'cái này' },
+    ],
+    examples: [
+      { sentence: 'I see a big sheep.', pronunciation: '/aɪ siː ə bɪɡ ʃiːp/', translationVi: 'Tôi thấy một con cừu lớn.' },
+      { sentence: 'Thank you for this gift.', pronunciation: '/θæŋk juː fɔːr ðɪs ɡɪft/', translationVi: 'Cảm ơn bạn vì món quà này.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-03-q1',
+        type: 'multiple_choice',
+        question: 'Ký hiệu "ː" sau nguyên âm trong IPA có nghĩa là gì?',
+        options: ['Đọc ngắn và nhanh', 'Đọc kéo dài hơn', 'Âm câm', 'Đọc thấp giọng'],
+        correctAnswer: 'Đọc kéo dài hơn',
+        explanationVi: 'Dấu ː ký hiệu nguyên âm dài, ví dụ /iː/ trong sheep dài hơn /ɪ/ trong ship.',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-04',
+    language: 'english',
+    level: 'A0',
+    topic: 'Basic Greetings',
+    title: 'Basic Greetings & Polite Phrases',
+    titleVi: 'Chào hỏi cơ bản và câu lịch sự',
+    durationMinutes: 10,
+    objectives: [
+      'Chào hỏi đúng theo buổi trong ngày.',
+      'Biết cảm ơn, xin lỗi và tạm biệt lịch sự.',
+    ],
+    explanationVi:
+      'Trong giao tiếp hằng ngày, "Hello" và "Hi" dùng được mọi lúc. Với môi trường lịch sự hơn (thầy cô, khách hàng, đồng nghiệp mới), bạn có thể chào theo buổi: Good morning / Good afternoon / Good evening.',
+    keyPoints: [
+      'Buổi sáng: Good morning · Buổi chiều: Good afternoon · Buổi tối: Good evening.',
+      'Good night dùng để chúc ngủ ngon hoặc tạm biệt vào đêm khuya, không dùng để chào gặp mặt.',
+      'Đáp lại "Thank you": You\'re welcome!',
+    ],
+    vocabulary: [
+      { word: 'Good morning', pronunciation: '/ɡʊd ˈmɔːrnɪŋ/', meaningVi: 'chào buổi sáng' },
+      { word: 'Good evening', pronunciation: '/ɡʊd ˈiːvnɪŋ/', meaningVi: 'chào buổi tối' },
+      { word: 'Excuse me', pronunciation: '/ɪkˈskjuːz miː/', meaningVi: 'xin lỗi (khi làm phiền/hỏi đường)' },
+      { word: 'Goodbye', pronunciation: '/ˌɡʊdˈbaɪ/', meaningVi: 'tạm biệt' },
+    ],
+    examples: [
+      { sentence: 'Good morning! How are you today?', pronunciation: '/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː təˈdeɪ/', translationVi: 'Chào buổi sáng! Hôm nay bạn khỏe không?' },
+      { sentence: 'I am fine, thank you. And you?', pronunciation: '/aɪ æm faɪn θæŋk juː ænd juː/', translationVi: 'Tôi khỏe, cảm ơn bạn. Còn bạn?' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-04-q1',
+        type: 'multiple_choice',
+        question: 'Bạn gặp đồng nghiệp lần đầu lúc 7 giờ tối. Câu chào phù hợp nhất là:',
+        options: ['Good night!', 'Good evening!', 'Good morning!', 'Goodbye!'],
+        correctAnswer: 'Good evening!',
+        explanationVi: 'Good evening dùng để chào gặp mặt buổi tối; Good night dùng khi tạm biệt/chúc ngủ ngon.',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-05',
+    language: 'english',
+    level: 'A0',
+    topic: 'Introducing Yourself',
+    title: 'Introducing Yourself Clearly',
+    titleVi: 'Tự giới thiệu bản thân',
+    durationMinutes: 12,
+    objectives: [
+      'Nói được tên, quê quán, nghề nghiệp và sở thích.',
+      'Hỏi lại thông tin lịch sự với người mới gặp.',
+    ],
+    explanationVi:
+      'Để tự giới thiệu ngắn gọn và tự nhiên, chỉ cần ghép 4 mẫu câu nền tảng: tên (My name is...), nơi ở (I am from / I live in...), nghề nghiệp (I am a...), và câu kết lịch sự (Nice to meet you!).',
+    keyPoints: [
+      'I am from Vietnam. (chỉ quốc tịch/quê quán)',
+      'I live in Hanoi. (chỉ nơi đang sinh sống hiện tại)',
+      'Nice to meet you! -> Nice to meet you, too!',
+    ],
+    vocabulary: [
+      { word: 'name', pronunciation: '/neɪm/', meaningVi: 'tên' },
+      { word: 'job', pronunciation: '/dʒɒb/', meaningVi: 'nghề nghiệp, công việc' },
+      { word: 'hobby', pronunciation: '/ˈhɒbi/', meaningVi: 'sở thích' },
+    ],
+    examples: [
+      { sentence: 'Hi, I am Tuan. I am from Vietnam.', translationVi: 'Chào bạn, tôi là Tuấn. Tôi đến từ Việt Nam.' },
+      { sentence: 'I work as a designer in Ho Chi Minh City.', translationVi: 'Tôi làm nghề thiết kế ở TP. Hồ Chí Minh.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-05-q1',
+        type: 'fill_blank',
+        question: 'Nice to ___ you! (Rất vui được gặp bạn)',
+        correctAnswer: 'meet',
+        explanationVi: 'Cụm cố định để chào khi mới làm quen là "Nice to meet you!".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-06',
+    language: 'english',
+    level: 'A0',
+    topic: 'Numbers, Dates & Time',
+    title: 'Numbers, Dates, and Telling Time',
+    titleVi: 'Số đếm, ngày tháng và cách nói giờ',
+    durationMinutes: 12,
+    objectives: [
+      'Đọc đúng số đếm 0–100 và tránh nhầm 13–19 với 30–90.',
+      'Nói giờ đơn giản và các thứ trong tuần.',
+    ],
+    explanationVi:
+      'Hãy chú ý nhấn trọng âm để phân biệt nhóm -teen (13–19, nhấn cuối: thirˈteen) và nhóm -ty (30–90, nhấn đầu: ˈthirty). Khi hỏi giờ, dùng "What time is it?" và trả lời "It is + giờ".',
+    keyPoints: [
+      '13: thirteen vs 30: thirty · 15: fifteen vs 50: fifty.',
+      'Giờ đúng: It is seven o\'clock. · Giờ lẻ: It is seven fifteen (7:15).',
+      'Giới từ: in (tháng/năm), on (ngày/thứ), at (giờ cụ thể).',
+    ],
+    vocabulary: [
+      { word: 'Monday', pronunciation: '/ˈmʌndeɪ/', meaningVi: 'thứ Hai' },
+      { word: 'today', pronunciation: '/təˈdeɪ/', meaningVi: 'hôm nay' },
+      { word: 'tomorrow', pronunciation: '/təˈmɒroʊ/', meaningVi: 'ngày mai' },
+      { word: 'clock', pronunciation: '/klɒk/', meaningVi: 'đồng hồ' },
+    ],
+    examples: [
+      { sentence: 'The class starts at nine thirty.', translationVi: 'Lớp học bắt đầu lúc 9 giờ 30.' },
+      { sentence: 'My birthday is in May.', translationVi: 'Sinh nhật tôi vào tháng Năm.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-06-q1',
+        type: 'multiple_choice',
+        question: 'I wake up ___ 6:30 every day.',
+        options: ['in', 'on', 'at', 'to'],
+        correctAnswer: 'at',
+        explanationVi: 'Trước giờ cụ thể luôn dùng giới từ "at".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-07',
+    language: 'english',
+    level: 'A0',
+    topic: 'Basic Nouns & Verbs',
+    title: 'Everyday Nouns and Action Verbs',
+    titleVi: 'Danh từ và động từ hành động cơ bản',
+    durationMinutes: 10,
+    objectives: ['Phân biệt danh từ (chỉ người/vật) và động từ (chỉ hành động).', 'Dùng mạo từ a/an đúng trước danh từ số ít đếm được.'],
+    explanationVi:
+      'Mỗi câu tiếng Anh cơ bản được tạo thành từ Danh từ/Đại từ và Động từ. Trước danh từ số ít đếm được bắt đầu bằng âm nguyên âm, dùng "an" (an apple, an hour); các trường hợp còn lại dùng "a" (a book, a university).',
+    keyPoints: ['a book (một quyển sách), an apple (một quả táo).', 'Động từ phổ biến: eat, drink, go, read, write, study, work, sleep.'],
+    vocabulary: [
+      { word: 'book', pronunciation: '/bʊk/', meaningVi: 'quyển sách' },
+      { word: 'apple', pronunciation: '/ˈæpəl/', meaningVi: 'quả táo' },
+      { word: 'read', pronunciation: '/riːd/', meaningVi: 'đọc' },
+      { word: 'write', pronunciation: '/raɪt/', meaningVi: 'viết' },
+    ],
+    examples: [
+      { sentence: 'I eat an apple every day.', translationVi: 'Tôi ăn một quả táo mỗi ngày.' },
+      { sentence: 'She reads a book at night.', translationVi: 'Cô ấy đọc một quyển sách vào ban đêm.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-07-q1',
+        type: 'multiple_choice',
+        question: 'He wants to buy ___ umbrella.',
+        options: ['a', 'an', 'many', 'are'],
+        correctAnswer: 'an',
+        explanationVi: '"umbrella" bắt đầu bằng âm nguyên âm /ʌ/ nên dùng "an".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-08',
+    language: 'english',
+    level: 'A0',
+    topic: 'Basic Sentence Structures',
+    title: 'Building Simple S + V + O Sentences',
+    titleVi: 'Cấu trúc câu cơ bản (Chủ ngữ + Động từ + Tân ngữ)',
+    durationMinutes: 10,
+    objectives: ['Sắp xếp đúng trật tự câu khẳng định tiếng Anh.', 'Biết đặt tính từ trước danh từ.'],
+    explanationVi:
+      'Trật tự cơ bản của tiếng Anh giống tiếng Việt ở khung chính: Chủ ngữ (S) + Động từ (V) + Tân ngữ (O). Tuy nhiên, tính từ đứng TRƯỚC danh từ (a red car — không nói a car red).',
+    keyPoints: ['S + V + O: I love coffee.', 'Adj + N: a small house, an easy lesson.'],
+    vocabulary: [
+      { word: 'subject', pronunciation: '/ˈsʌbdʒɪkt/', meaningVi: 'chủ ngữ' },
+      { word: 'sentence', pronunciation: '/ˈsentəns/', meaningVi: 'câu' },
+    ],
+    examples: [
+      { sentence: 'She drinks warm milk.', translationVi: 'Cô ấy uống sữa ấm.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-08-q1',
+        type: 'multiple_choice',
+        question: 'Chọn cụm từ đúng ngữ pháp cho "một bài học dễ":',
+        options: ['a lesson easy', 'an easy lesson', 'a easy lesson', 'easy a lesson'],
+        correctAnswer: 'an easy lesson',
+        explanationVi: 'Tính từ "easy" đứng trước danh từ "lesson", và dùng "an" vì "easy" bắt đầu bằng nguyên âm /iː/.',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-09',
+    language: 'english',
+    level: 'A0',
+    topic: 'Personal Pronouns',
+    title: 'Personal Pronouns & Possessives',
+    titleVi: 'Đại từ nhân xưng và tính từ sở hữu',
+    durationMinutes: 10,
+    objectives: ['Sử dụng đúng I, you, we, they, he, she, it.', 'Ghép đúng tính từ sở hữu (my, your, his, her, our, their).'],
+    explanationVi:
+      'Đại từ nhân xưng thay thế cho tên người hoặc vật ở vị trí chủ ngữ. Khi muốn nói "của tôi, của anh ấy, của cô ấy", dùng tính từ sở hữu đứng ngay trước danh từ.',
+    keyPoints: ['I → my · You → your · He → his · She → her · We → our · They → their · It → its.'],
+    vocabulary: [
+      { word: 'their', pronunciation: '/ðer/', meaningVi: 'của họ' },
+      { word: 'our', pronunciation: '/aʊər/', meaningVi: 'của chúng tôi' },
+    ],
+    examples: [
+      { sentence: 'She is my sister. Her name is Hoa.', translationVi: 'Cô ấy là em gái tôi. Tên cô ấy là Hoa.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-09-q1',
+        type: 'multiple_choice',
+        question: 'This is my brother. ___ name is Nam.',
+        options: ['He', 'His', 'Her', 'Him'],
+        correctAnswer: 'His',
+        explanationVi: 'Đứng trước danh từ "name" và chỉ "của anh ấy" nên dùng tính từ sở hữu "His".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-10',
+    language: 'english',
+    level: 'A0',
+    topic: 'Be Verbs',
+    title: 'Mastering am / is / are',
+    titleVi: 'Thành thạo động từ to be (am / is / are)',
+    durationMinutes: 10,
+    objectives: ['Chia đúng am / is / are theo từng chủ ngữ.', 'Viết được câu phủ định và câu hỏi với to be.'],
+    explanationVi: 'I đi với am; He/She/It và danh từ số ít đi với is; You/We/They và danh từ số nhiều đi với are.',
+    keyPoints: ['I am = I\'m · She is = She\'s · We are = We\'re.', 'Câu hỏi: đảo am/is/are lên đầu câu.'],
+    vocabulary: [
+      { word: 'ready', pronunciation: '/ˈredi/', meaningVi: 'sẵn sàng' },
+      { word: 'busy', pronunciation: '/ˈbɪzi/', meaningVi: 'bận rộn' },
+    ],
+    examples: [
+      { sentence: 'Are you ready to start?', translationVi: 'Bạn đã sẵn sàng bắt đầu chưa?' },
+      { sentence: 'No, I am not busy right now.', translationVi: 'Không, lúc này tôi không bận.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-10-q1',
+        type: 'multiple_choice',
+        question: '___ they from Vietnam?',
+        options: ['Am', 'Is', 'Are', 'Do'],
+        correctAnswer: 'Are',
+        explanationVi: 'Chủ ngữ "they" đi với động từ to be "Are".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-11',
+    language: 'english',
+    level: 'A0',
+    topic: 'Simple Present Tense',
+    title: 'Simple Present for Daily Facts',
+    titleVi: 'Thì Hiện tại đơn trong giao tiếp',
+    durationMinutes: 12,
+    objectives: ['Nói về thói quen và sự thật hằng ngày.', 'Chia đúng -s/-es với he/she/it.'],
+    explanationVi: 'Khi nói về việc làm mỗi ngày, dùng Hiện tại đơn. Nhớ thêm -s/-es sau động từ khi chủ ngữ là ngôi thứ ba số ít (he, she, it).',
+    keyPoints: ['I/You/We/They + V · He/She/It + V-s/es.', 'Phủ định: don\'t / doesn\'t + V nguyên mẫu.'],
+    vocabulary: [
+      { word: 'usually', pronunciation: '/ˈjuːʒuəli/', meaningVi: 'thường xuyên' },
+      { word: 'always', pronunciation: '/ˈɔːlweɪz/', meaningVi: 'luôn luôn' },
+    ],
+    examples: [
+      { sentence: 'I usually study for 30 minutes.', translationVi: 'Tôi thường học trong 30 phút.' },
+      { sentence: 'She studies Chinese at night.', translationVi: 'Cô ấy học tiếng Trung vào buổi tối.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-11-q1',
+        type: 'multiple_choice',
+        question: 'He ___ coffee in the morning.',
+        options: ['drink', 'drinks', 'drinking', 'is drink'],
+        correctAnswer: 'drinks',
+        explanationVi: 'Chủ ngữ "He" ở hiện tại đơn yêu cầu thêm -s vào "drink".',
+      },
+    ],
+  },
+  {
+    id: 'en-a0-12',
+    language: 'english',
+    level: 'A0',
+    topic: 'Basic Questions & Answers',
+    title: 'Wh- Questions & Yes/No Questions',
+    titleVi: 'Câu hỏi cơ bản (What, Where, Who, When, Why, How)',
+    durationMinutes: 12,
+    objectives: ['Phân biệt 6 từ để hỏi Wh- cơ bản.', 'Tạo và trả lời câu hỏi Yes/No đơn giản.'],
+    explanationVi: 'Các từ để hỏi luôn đứng đầu câu: What (cái gì), Where (ở đâu), Who (ai), When (khi nào), Why (tại sao), How (như thế nào).',
+    keyPoints: ['What do you do? (Bạn làm nghề gì?)', 'Where do you live? (Bạn sống ở đâu?)'],
+    vocabulary: [
+      { word: 'where', pronunciation: '/wer/', meaningVi: 'ở đâu' },
+      { word: 'when', pronunciation: '/wen/', meaningVi: 'khi nào' },
+      { word: 'because', pronunciation: '/bɪˈkɒz/', meaningVi: 'bởi vì' },
+    ],
+    examples: [
+      { sentence: 'Where is the train station?', translationVi: 'Nhà ga tàu ở đâu vậy?' },
+      { sentence: 'Why do you learn English? Because I want a better job.', translationVi: 'Tại sao bạn học tiếng Anh? Vì tôi muốn có công việc tốt hơn.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a0-12-q1',
+        type: 'multiple_choice',
+        question: '___ do you study? — Every evening at 8 PM.',
+        options: ['Where', 'When', 'Who', 'What'],
+        correctAnswer: 'When',
+        explanationVi: 'Câu trả lời nói về thời gian nên dùng từ để hỏi "When".',
+      },
+    ],
+  },
+
+  // === A1: BEGINNER ===
+  {
+    id: 'en-a1-01',
+    language: 'english',
+    level: 'A1',
+    topic: 'Daily Routines',
+    title: 'Talking About Your Daily Routine',
+    titleVi: 'Kể về thói quen sinh hoạt hằng ngày',
+    durationMinutes: 14,
+    objectives: ['Miêu tả các hoạt động từ sáng đến tối.', 'Sử dụng từ nối trình tự: first, then, after that, finally.'],
+    explanationVi: 'Kết hợp thì Hiện tại đơn với các trạng từ chỉ tần suất và từ nối thời gian giúp bạn kể về một ngày của mình mạch lạc và tự nhiên hơn.',
+    keyPoints: ['Cụm động từ cố định: wake up, get dressed, have breakfast, go to bed.', 'Dùng "then" và "after that" để nối chuỗi hoạt động.'],
+    vocabulary: [
+      { word: 'wake up', pronunciation: '/weɪk ʌp/', meaningVi: 'thức dậy' },
+      { word: 'commute', pronunciation: '/kəˈmjuːt/', meaningVi: 'đi lại (đi làm/đi học)' },
+      { word: 'relax', pronunciation: '/rɪˈlæks/', meaningVi: 'thư giãn' },
+    ],
+    examples: [
+      { sentence: 'First, I wash my face. Then, I make coffee.', translationVi: 'Đầu tiên, tôi rửa mặt. Sau đó, tôi pha cà phê.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a1-01-q1',
+        type: 'multiple_choice',
+        question: 'Chọn cụm động từ đúng: "I ___ breakfast at 7:00 AM."',
+        options: ['do', 'have', 'go', 'make to'],
+        correctAnswer: 'have',
+        explanationVi: 'Dùng "have breakfast" hoặc "eat breakfast" để nói ăn sáng.',
+      },
+    ],
+  },
+  {
+    id: 'en-a1-02',
+    language: 'english',
+    level: 'A1',
+    topic: 'Shopping & Prices',
+    title: 'Shopping, Prices & Polite Requests',
+    titleVi: 'Mua sắm, hỏi giá và yêu cầu lịch sự',
+    durationMinutes: 14,
+    objectives: ['Hỏi giá tiền với How much.', 'Yêu cầu thử đồ, thanh toán bằng thẻ hoặc tiền mặt.'],
+    explanationVi: 'Khi mua đồ tại cửa hàng, dùng "How much is this?" cho vật số ít và "How much are these?" cho vật số nhiều.',
+    keyPoints: ['Can I try this on? (Tôi thử cái này được không?)', 'Pay by card / Pay in cash.'],
+    vocabulary: [
+      { word: 'receipt', pronunciation: '/rɪˈsiːt/', meaningVi: 'hóa đơn biên lai' },
+      { word: 'discount', pronunciation: '/ˈdɪskaʊnt/', meaningVi: 'giảm giá' },
+      { word: 'cash', pronunciation: '/kæʃ/', meaningVi: 'tiền mặt' },
+    ],
+    examples: [
+      { sentence: 'How much is this jacket?', translationVi: 'Chiếc áo khoác này giá bao nhiêu?' },
+      { sentence: 'Can I pay by card?', translationVi: 'Tôi có thể thanh toán bằng thẻ không?' },
+    ],
+    exercises: [
+      {
+        id: 'en-a1-02-q1',
+        type: 'multiple_choice',
+        question: 'How much ___ these shoes?',
+        options: ['is', 'are', 'do', 'does'],
+        correctAnswer: 'are',
+        explanationVi: '"these shoes" là danh từ số nhiều nên dùng động từ to be "are".',
+      },
+    ],
+  },
+  {
+    id: 'en-a1-03',
+    language: 'english',
+    level: 'A1',
+    topic: 'Food & Directions',
+    title: 'Ordering Food & Asking Directions',
+    titleVi: 'Gọi món ăn và hỏi đường đi',
+    durationMinutes: 14,
+    objectives: ['Gọi món lịch sự với I would like.', 'Hiểu chỉ dẫn rẽ trái, rẽ phải, đi thẳng.'],
+    explanationVi: 'Dùng "I\'d like..." thay cho "I want..." khi gọi món để câu lịch sự hơn. Với chỉ đường, ghi nhớ: go straight, turn left/right, next to, across from.',
+    keyPoints: ['go straight ahead (đi thẳng), turn left (rẽ trái), turn right (rẽ phải).', 'across from (đối diện), next to (bên cạnh).'],
+    vocabulary: [
+      { word: 'straight', pronunciation: '/streɪt/', meaningVi: 'đi thẳng' },
+      { word: 'opposite', pronunciation: '/ˈɒpəzɪt/', meaningVi: 'đối diện' },
+      { word: 'menu', pronunciation: '/ˈmenjuː/', meaningVi: 'thực đơn' },
+    ],
+    examples: [
+      { sentence: 'Go straight and turn left at the corner.', translationVi: 'Đi thẳng rồi rẽ trái ở góc đường.' },
+      { sentence: 'I would like a cup of iced tea, please.', translationVi: 'Cho tôi xin một ly trà đá.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a1-03-q1',
+        type: 'multiple_choice',
+        question: 'Cách gọi món lịch sự hơn câu "I want coffee":',
+        options: ['Give me coffee.', 'I would like a coffee, please.', 'Coffee now.', 'I take coffee.'],
+        correctAnswer: 'I would like a coffee, please.',
+        explanationVi: '"I would like..." kèm "please" là cách gọi món lịch sự chuẩn giao tiếp.',
+      },
+    ],
+  },
+  {
+    id: 'en-a1-04',
+    language: 'english',
+    level: 'A1',
+    topic: 'Modal Verbs & Future',
+    title: 'Modal Verbs (can, should, must) & Future',
+    titleVi: 'Động từ khuyết thiếu & nói về tương lai',
+    durationMinutes: 15,
+    objectives: ['Dùng can (có thể), should (nên), must (phải).', 'Phân biệt will và be going to cho dự định tương lai.'],
+    explanationVi: 'Sau động từ khuyết thiếu (can, should, must, will), động từ luôn ở dạng nguyên mẫu không "to". Dùng "be going to" cho kế hoạch đã chuẩn bị trước, và "will" cho quyết định tức thời.',
+    keyPoints: ['You should rest. (không dùng should to rest).', 'I am going to visit Da Nang next month.'],
+    vocabulary: [
+      { word: 'plan', pronunciation: '/plæn/', meaningVi: 'kế hoạch' },
+      { word: 'advice', pronunciation: '/ədˈvaɪs/', meaningVi: 'lời khuyên' },
+    ],
+    examples: [
+      { sentence: 'You should drink more water.', translationVi: 'Bạn nên uống nhiều nước hơn.' },
+      { sentence: 'I am going to start studying Chinese tomorrow.', translationVi: 'Ngày mai tôi dự định bắt đầu học tiếng Trung.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a1-04-q1',
+        type: 'multiple_choice',
+        question: 'She can ___ English very clearly.',
+        options: ['speaks', 'speaking', 'speak', 'to speak'],
+        correctAnswer: 'speak',
+        explanationVi: 'Sau động từ khuyết thiếu "can" luôn là động từ nguyên mẫu không to.',
+      },
+    ],
+  },
+
+  // === A2: ELEMENTARY ===
+  {
+    id: 'en-a2-01',
+    language: 'english',
+    level: 'A2',
+    topic: 'Travel & Workplace',
+    title: 'Travel & Workplace Communication',
+    titleVi: 'Giao tiếp khi du lịch và tại nơi làm việc',
+    durationMinutes: 16,
+    objectives: ['Xử lý đặt phòng, check-in sân bay.', 'Viết và trả lời tin nhắn công việc lịch sự.'],
+    explanationVi: 'Ở trình độ A2, bạn bắt đầu nối ý bằng câu phức (because, although, if) và nắm vững các mẫu câu thực tế tại sân bay, khách sạn và văn phòng.',
+    keyPoints: ['I have a reservation under the name...', 'Could you send me the file by Friday?'],
+    vocabulary: [
+      { word: 'boarding pass', pronunciation: '/ˈbɔːrdɪŋ pæs/', meaningVi: 'thẻ lên máy bay' },
+      { word: 'confirm', pronunciation: '/kənˈfɜːrm/', meaningVi: 'xác nhận' },
+      { word: 'update', pronunciation: '/ʌpˈdeɪt/', meaningVi: 'cập nhật' },
+    ],
+    examples: [
+      { sentence: 'Could you confirm our meeting time for tomorrow?', translationVi: 'Bạn có thể xác nhận giờ họp ngày mai của chúng ta không?' },
+    ],
+    exercises: [
+      {
+        id: 'en-a2-01-q1',
+        type: 'multiple_choice',
+        question: 'I made a hotel ___ for three nights.',
+        options: ['reservation', 'homework', 'luggage', 'traffic'],
+        correctAnswer: 'reservation',
+        explanationVi: '"make a reservation" nghĩa là đặt chỗ/đặt phòng trước.',
+      },
+    ],
+  },
+  {
+    id: 'en-a2-02',
+    language: 'english',
+    level: 'A2',
+    topic: 'Comparatives & Conditionals',
+    title: 'Comparatives, Superlatives & First Conditional',
+    titleVi: 'So sánh hơn/nhất và câu điều kiện loại 1',
+    durationMinutes: 16,
+    objectives: ['So sánh tính từ ngắn (-er/-est) và dài (more/most).', 'Áp dụng câu điều kiện loại 1 cho tình huống có thật.'],
+    explanationVi: 'Tính từ ngắn (1 âm tiết) thêm -er/-est; tính từ dài (từ 2 âm tiết trở lên không tận cùng -y) dùng more/most. Câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V.',
+    keyPoints: ['faster / the fastest · more expensive / the most expensive.', 'If it rains, I will stay home.'],
+    vocabulary: [
+      { word: 'convenient', pronunciation: '/kənˈviːniənt/', meaningVi: 'thuận tiện' },
+      { word: 'compare', pronunciation: '/kəmˈper/', meaningVi: 'so sánh' },
+    ],
+    examples: [
+      { sentence: 'The subway is faster than the bus.', translationVi: 'Tàu điện ngầm nhanh hơn xe buýt.' },
+      { sentence: 'If you practice daily, your English will improve.', translationVi: 'Nếu bạn luyện tập mỗi ngày, tiếng Anh của bạn sẽ cải thiện.' },
+    ],
+    exercises: [
+      {
+        id: 'en-a2-02-q1',
+        type: 'multiple_choice',
+        question: 'If she ___ early, she will catch the train.',
+        options: ['leaves', 'left', 'will leave', 'leaving'],
+        correctAnswer: 'leaves',
+        explanationVi: 'Trong mệnh đề If của câu điều kiện loại 1, dùng thì hiện tại đơn (leaves).',
+      },
+    ],
+  },
+
+  // === TOEIC FOUNDATION & PRACTICE ===
+  {
+    id: 'en-tf-01',
+    language: 'english',
+    level: 'TOEIC Foundation',
+    topic: 'TOEIC Structure & Traps',
+    title: 'Understanding the 7 TOEIC L&R Parts',
+    titleVi: 'Chiến lược nền tảng cho 7 phần thi TOEIC L&R',
+    durationMinutes: 18,
+    objectives: ['Nắm cấu trúc 200 câu / 120 phút của đề thi TOEIC.', 'Tránh các bẫy đồng âm và từ loại phổ biến.'],
+    explanationVi: 'Bài thi TOEIC Listening & Reading gồm 100 câu Nghe (45 phút, Part 1–4) và 100 câu Đọc (75 phút, Part 5–7). Người mới nên ưu tiên xây vốn từ vựng công sở và giải chắc Part 1, 2, 5 trước khi tăng tốc Part 6 và 7.',
+    keyPoints: [
+      'Listening: P1 (6 câu), P2 (25 câu), P3 (39 câu), P4 (30 câu).',
+      'Reading: P5 (30 câu), P6 (16 câu), P7 (54 câu).',
+      'Không bỏ trống đáp án vì TOEIC không trừ điểm câu sai.',
+    ],
+    vocabulary: [
+      { word: 'applicant', pronunciation: '/ˈæplɪkənt/', meaningVi: 'ứng viên xin việc' },
+      { word: 'quarter', pronunciation: '/ˈkwɔːrtər/', meaningVi: 'quý (3 tháng)' },
+      { word: 'warranty', pronunciation: '/ˈwɔːrənti/', meaningVi: 'chế độ bảo hành' },
+    ],
+    examples: [
+      { sentence: 'All applicants must submit their resumes by Friday.', translationVi: 'Tất cả ứng viên phải nộp hồ sơ trước thứ Sáu.' },
+    ],
+    exercises: [
+      {
+        id: 'en-tf-01-q1',
+        type: 'multiple_choice',
+        question: 'Phần Reading trong bài thi TOEIC chuẩn kéo dài bao nhiêu phút?',
+        options: ['45 phút', '60 phút', '75 phút', '90 phút'],
+        correctAnswer: '75 phút',
+        explanationVi: 'Listening kéo dài khoảng 45 phút (100 câu), Reading kéo dài 75 phút (100 câu). Tổng cộng 120 phút.',
+      },
+    ],
+  },
+  {
+    id: 'en-tp-01',
+    language: 'english',
+    level: 'TOEIC Practice',
+    topic: 'Workplace Emails & Part 5 Drills',
+    title: 'Fast Elimination Techniques for Part 5 & 7',
+    titleVi: 'Kỹ thuật loại trừ nhanh trong Part 5 và đọc lướt Part 7',
+    durationMinutes: 20,
+    objectives: ['Xác định câu từ vựng vs câu ngữ pháp trong 3 giây.', 'Tìm từ khóa (scanning) khi đọc email và thông báo.'],
+    explanationVi: 'Với Part 5, đọc 4 đáp án trước: nếu khác đuôi (cùng gốc từ) thì chỉ cần xét vị trí từ loại xung quanh chỗ trống để tiết kiệm thời gian cho Part 7. Với Part 7, đọc câu hỏi trước rồi quét ngày tháng, tên riêng và từ khóa trong bài.',
+    keyPoints: [
+      'Dành tối đa 10–12 phút cho 30 câu Part 5.',
+      'Chú ý liên từ (although, because, despite + N/V-ing).',
+    ],
+    vocabulary: [
+      { word: 'despite', pronunciation: '/dɪˈspaɪt/', meaningVi: 'mặc dù (+ N/V-ing)' },
+      { word: 'deadline', pronunciation: '/ˈdedlaɪn/', meaningVi: 'hạn chót' },
+      { word: 'postpone', pronunciation: '/poʊstˈpoʊn/', meaningVi: 'trì hoãn, dời lịch' },
+    ],
+    examples: [
+      { sentence: 'Despite the heavy rain, the conference started on time.', translationVi: 'Mặc dù mưa lớn, hội nghị vẫn bắt đầu đúng giờ.' },
+    ],
+    exercises: [
+      {
+        id: 'en-tp-01-q1',
+        type: 'multiple_choice',
+        question: '___ the tight deadline, our team delivered high-quality results.',
+        options: ['Although', 'Despite', 'Because', 'While'],
+        correctAnswer: 'Despite',
+        explanationVi: 'Sau chỗ trống là cụm danh từ "the tight deadline" (không có động từ chia thì) nên dùng giới từ "Despite".',
+      },
+    ],
+  },
+];

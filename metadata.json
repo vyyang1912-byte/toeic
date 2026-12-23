@@ -1,0 +1,6 @@
+{
+  "name": "LINGO ZERO",
+  "description": "Learn from Zero. Grow Every Day. A personal bilingual language learning platform for Vietnamese beginners studying English, Mandarin Chinese (HSK 3.0), and TOEIC preparation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
